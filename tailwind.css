@@ -1,0 +1,1580 @@
+@import "tailwindcss";
+@plugin "daisyui" {
+  themes: all;
+}
+
+/* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+   Theme: Pink Glassmorphism (pinksnow / pink-snow)
+   KÃ­nh há»“ng â€” chá»‰ palette + glass chrome
+   â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
+@plugin "daisyui/theme" {
+  name: "pinksnow";
+  default: true;
+  prefersdark: false;
+  color-scheme: light;
+
+  --color-base-100: #ffd2e4;
+  --color-base-200: #ffb7d2;
+  --color-base-300: #ff8fbd;
+  --color-base-content: #4d102c;
+
+  --color-primary: #c2185b;
+  --color-primary-content: #ffffff;
+
+  --color-secondary: #f43f8e;
+  --color-secondary-content: #ffffff;
+
+  --color-accent: #e11d68;
+  --color-accent-content: #ffffff;
+
+  --color-neutral: #3a1930;
+  --color-neutral-content: #fff5f9;
+
+  --color-info: #2563eb;
+  --color-info-content: #ffffff;
+  --color-success: #15803d;
+  --color-success-content: #ffffff;
+  --color-warning: #d97706;
+  --color-warning-content: #ffffff;
+  --color-error: #be123c;
+  --color-error-content: #ffffff;
+
+  --radius-selector: 1rem;
+  --radius-field: 0.75rem;
+  --radius-box: 1.25rem;
+}
+
+/* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+   Theme: Glass â€” soft blur chrome (mobile-safe)
+   â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
+@plugin "daisyui/theme" {
+  name: "glass";
+  default: false;
+  prefersdark: false;
+  color-scheme: light;
+
+  --color-base-100: oklch(97% 0.01 250);
+  --color-base-200: oklch(94% 0.015 250);
+  --color-base-300: oklch(90% 0.02 250);
+  --color-base-content: oklch(22% 0.03 250);
+
+  /* Keep Huy Locket accent feel (warm amber-gold) */
+  --color-primary: oklch(78% 0.16 85);
+  --color-primary-content: oklch(98% 0.01 85);
+
+  --color-secondary: oklch(72% 0.08 250);
+  --color-secondary-content: oklch(20% 0.03 250);
+
+  --color-accent: oklch(78% 0.16 85);
+  --color-accent-content: oklch(98% 0.01 85);
+
+  --color-neutral: oklch(28% 0.03 250);
+  --color-neutral-content: oklch(98% 0.005 250);
+
+  --color-info: oklch(72% 0.1 230);
+  --color-info-content: oklch(22% 0.04 230);
+  --color-success: oklch(70% 0.14 155);
+  --color-success-content: oklch(20% 0.04 155);
+  --color-warning: oklch(82% 0.14 85);
+  --color-warning-content: oklch(28% 0.05 85);
+  --color-error: oklch(62% 0.2 25);
+  --color-error-content: oklch(98% 0.01 25);
+
+  --radius-selector: 1rem;
+  --radius-field: 0.75rem;
+  --radius-box: 1.25rem;
+}
+
+/* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+   Theme: Há»“ng Sakura Glass (pink-sakura-glass)
+   KÃ­nh há»“ng sakura â€” palette + glass chrome
+   â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
+@plugin "daisyui/theme" {
+  name: "pink-sakura-glass";
+  default: false;
+  prefersdark: false;
+  color-scheme: light;
+
+  --color-base-100: #fff7fb;
+  --color-base-200: #ffecf3;
+  --color-base-300: #ffd6e7;
+  --color-base-content: #40152b;
+
+  --color-primary: #ff4f9a;
+  --color-primary-content: #ffffff;
+
+  --color-secondary: #ff85bd;
+  --color-secondary-content: #40152b;
+
+  --color-accent: #c86bfa;
+  --color-accent-content: #ffffff;
+
+  --color-neutral: #40152b;
+  --color-neutral-content: #fff7fb;
+
+  --color-info: oklch(75% 0.1 230);
+  --color-info-content: oklch(25% 0.04 230);
+  --color-success: oklch(72% 0.14 155);
+  --color-success-content: oklch(20% 0.04 155);
+  --color-warning: oklch(85% 0.12 85);
+  --color-warning-content: oklch(30% 0.05 85);
+  --color-error: oklch(65% 0.2 25);
+  --color-error-content: oklch(98% 0.01 25);
+
+  --radius-selector: 1rem;
+  --radius-field: 0.75rem;
+  --radius-box: 1.25rem;
+}
+
+/*
+ * Há»“ng Sakura Glass â€” pink-sakura-glass
+ * Only color / background / border / shadow / opacity / backdrop-filter.
+ * Do not change layout geometry.
+ */
+html[data-theme="pink-sakura-glass"] {
+  color-scheme: light;
+
+  --sakura-bg-start: #fff7fb;
+  --sakura-bg-end: #ffe4f1;
+  --sakura-pink: #ff4f9a;
+  --sakura-pink-soft: #ff85bd;
+  --sakura-purple: #c86bfa;
+  --sakura-glass: rgba(255, 255, 255, 0.58);
+  --sakura-glass-border: rgba(255, 255, 255, 0.78);
+  --sakura-glass-shadow: 0 12px 32px rgba(255, 79, 154, 0.18);
+  --sakura-text: #40152b;
+  --sakura-text-secondary: #7f4a66;
+
+  --page-bg: var(--sakura-bg-start);
+  --surface: var(--sakura-glass);
+  --surface-strong: rgba(255, 255, 255, 0.72);
+  --text-primary: var(--sakura-text);
+  --text-secondary: var(--sakura-text-secondary);
+  --border-soft: var(--sakura-glass-border);
+  --accent: var(--sakura-pink);
+  --accent-contrast: #ffffff;
+  --shadow-pink: var(--sakura-glass-shadow);
+
+  --color-base-content: var(--sakura-text);
+  --color-primary: var(--sakura-pink);
+  --color-primary-content: #ffffff;
+}
+
+html[data-theme="pink-sakura-glass"],
+html[data-theme="pink-sakura-glass"] body {
+  min-height: 100%;
+  color: var(--sakura-text);
+  background:
+    radial-gradient(
+      50% 40% at 10% 15%,
+      color-mix(in srgb, var(--sakura-pink-soft) 22%, transparent),
+      transparent 65%
+    ),
+    radial-gradient(
+      45% 38% at 90% 80%,
+      color-mix(in srgb, var(--sakura-purple) 16%, transparent),
+      transparent 68%
+    ),
+    linear-gradient(
+      135deg,
+      var(--sakura-bg-start) 0%,
+      var(--sakura-bg-end) 100%
+    ) !important;
+  background-attachment: fixed;
+}
+
+html[data-theme="pink-sakura-glass"] body:has([data-locket-camera]) {
+  background:
+    radial-gradient(
+      48% 38% at 12% 14%,
+      color-mix(in srgb, var(--sakura-pink-soft) 18%, transparent),
+      transparent 62%
+    ),
+    radial-gradient(
+      42% 36% at 88% 82%,
+      color-mix(in srgb, var(--sakura-purple) 12%, transparent),
+      transparent 65%
+    ),
+    linear-gradient(
+      135deg,
+      var(--sakura-bg-start) 0%,
+      var(--sakura-bg-end) 100%
+    ) !important;
+  background-attachment: scroll !important;
+}
+
+html[data-theme="pink-sakura-glass"] .pinkSnowSurface,
+html[data-theme="pink-sakura-glass"] .cameraControlPill,
+html[data-theme="pink-sakura-glass"] .cameraBottomNav,
+html[data-theme="pink-sakura-glass"] .historyChip {
+  background: var(--sakura-glass) !important;
+  border: 1px solid var(--sakura-glass-border) !important;
+  box-shadow: var(--sakura-glass-shadow) !important;
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  color: var(--sakura-text) !important;
+}
+
+html[data-theme="pink-sakura-glass"] .cameraControlPill::before {
+  background: linear-gradient(
+    110deg,
+    rgba(255, 255, 255, 0.4),
+    transparent 38%,
+    transparent 68%,
+    rgba(255, 133, 189, 0.15)
+  ) !important;
+}
+
+html[data-theme="pink-sakura-glass"] .pillSideBtn,
+html[data-theme="pink-sakura-glass"] .cameraSideBtn {
+  background: transparent !important;
+  border-color: transparent !important;
+  color: var(--sakura-text) !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+html[data-theme="pink-sakura-glass"] .pillSideBtn svg,
+html[data-theme="pink-sakura-glass"] .cameraSideBtn svg {
+  color: var(--sakura-text) !important;
+  stroke: var(--sakura-text);
+}
+
+html[data-theme="pink-sakura-glass"] .pillSideBtn:active:not(:disabled),
+html[data-theme="pink-sakura-glass"] .cameraSideBtn:active:not(:disabled) {
+  color: var(--sakura-pink) !important;
+}
+html[data-theme="pink-sakura-glass"] .pillSideBtn:active:not(:disabled) svg {
+  color: var(--sakura-pink) !important;
+  stroke: var(--sakura-pink);
+}
+
+html[data-theme="pink-sakura-glass"] .pillSideBtn:disabled {
+  opacity: 0.42;
+}
+
+html[data-theme="pink-sakura-glass"] header button.w-11,
+html[data-theme="pink-sakura-glass"] header .w-11.h-11.rounded-full,
+html[data-theme="pink-sakura-glass"] [data-header-profile="true"] > div.absolute,
+html[data-theme="pink-sakura-glass"] [data-header-chat="true"],
+html[data-theme="pink-sakura-glass"] [data-header-menu="true"],
+html[data-theme="pink-sakura-glass"] button.w-11.h-11 {
+  background: var(--sakura-glass) !important;
+  border: 1px solid var(--sakura-glass-border) !important;
+  box-shadow: var(--sakura-glass-shadow) !important;
+  backdrop-filter: blur(14px) !important;
+  -webkit-backdrop-filter: blur(14px) !important;
+  color: var(--sakura-text) !important;
+}
+
+html[data-theme="pink-sakura-glass"] [data-friends-pill="true"],
+html[data-theme="pink-sakura-glass"] header button.absolute.rounded-3xl {
+  background: var(--sakura-glass) !important;
+  border: 1px solid var(--sakura-glass-border) !important;
+  box-shadow: var(--sakura-glass-shadow) !important;
+  backdrop-filter: blur(14px) !important;
+  -webkit-backdrop-filter: blur(14px) !important;
+  color: var(--sakura-text) !important;
+}
+
+html[data-theme="pink-sakura-glass"] header .bg-base-300\/70.rounded-full.absolute,
+html[data-theme="pink-sakura-glass"] .bg-base-300\/70.backdrop-blur-\[4px\] {
+  background: var(--sakura-glass) !important;
+  border: 1px solid var(--sakura-glass-border) !important;
+  box-shadow: 0 8px 24px rgba(255, 79, 154, 0.14) !important;
+  backdrop-filter: blur(14px) !important;
+  -webkit-backdrop-filter: blur(14px) !important;
+}
+
+html[data-theme="pink-sakura-glass"] .border-camera-custome,
+html[data-theme="pink-sakura-glass"] .cameraShutterRing {
+  color: var(--sakura-pink) !important;
+  box-shadow: 0 0 0 5px var(--sakura-pink) !important;
+}
+
+html[data-theme="pink-sakura-glass"] .cameraShutterCore,
+html[data-theme="pink-sakura-glass"] button[aria-label="Chá»¥p áº£nh"] .bg-white {
+  background: #ffffff !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.95);
+}
+
+html[data-theme="pink-sakura-glass"] [data-zoom-slider] .bg-white\/35 {
+  background-color: rgba(255, 133, 189, 0.35) !important;
+}
+html[data-theme="pink-sakura-glass"] [data-zoom-slider] .bg-white\/90 {
+  background-color: var(--sakura-pink) !important;
+}
+html[data-theme="pink-sakura-glass"] [data-zoom-slider] .rounded-full.bg-white {
+  background: #ffffff !important;
+  border: 1px solid var(--sakura-glass-border) !important;
+  box-shadow: 0 4px 12px rgba(255, 79, 154, 0.14) !important;
+}
+
+html[data-theme="pink-sakura-glass"] [data-zoom-badge="true"] > div {
+  background: var(--sakura-glass) !important;
+  border: 1px solid var(--sakura-glass-border) !important;
+  color: var(--sakura-text) !important;
+  box-shadow: 0 4px 16px rgba(255, 79, 154, 0.14) !important;
+  backdrop-filter: blur(12px) !important;
+  -webkit-backdrop-filter: blur(12px) !important;
+}
+
+html[data-theme="pink-sakura-glass"] .cameraBottomNavBtn {
+  color: var(--sakura-text-secondary) !important;
+}
+html[data-theme="pink-sakura-glass"] .cameraBottomNavBtn.is-active,
+html[data-theme="pink-sakura-glass"] .glassButtonActive {
+  background: color-mix(in srgb, var(--sakura-pink) 18%, transparent) !important;
+  border: 1px solid color-mix(in srgb, var(--sakura-pink) 35%, transparent) !important;
+  color: var(--sakura-pink) !important;
+  box-shadow: none !important;
+}
+
+html[data-theme="pink-sakura-glass"] .menuDrawer,
+html[data-theme="pink-sakura-glass"] .fixed.z-60.top-0.right-0.bg-base-100,
+html[data-theme="pink-sakura-glass"] .bg-base-100.flex.flex-col {
+  background: rgba(255, 247, 251, 0.78) !important;
+  border-color: var(--sakura-glass-border) !important;
+  box-shadow: -8px 0 32px rgba(255, 79, 154, 0.14) !important;
+  backdrop-filter: blur(14px) !important;
+  -webkit-backdrop-filter: blur(14px) !important;
+  color: var(--sakura-text) !important;
+}
+
+html[data-theme="pink-sakura-glass"] .menuBackdrop,
+html[data-theme="pink-sakura-glass"] .fixed.inset-0.bg-base-100\/10 {
+  background: rgba(64, 21, 43, 0.12) !important;
+  backdrop-filter: blur(2px) !important;
+  -webkit-backdrop-filter: blur(2px) !important;
+}
+
+html[data-theme="pink-sakura-glass"] .menu a.bg-base-300,
+html[data-theme="pink-sakura-glass"] .menu a[aria-current="page"] {
+  background: color-mix(in srgb, var(--sakura-pink) 14%, transparent) !important;
+  color: var(--sakura-pink) !important;
+}
+
+html[data-theme="pink-sakura-glass"] .modal-box,
+html[data-theme="pink-sakura-glass"] [role="dialog"]:not([data-draft-library]),
+html[data-theme="pink-sakura-glass"] .bg-base-100:not(.draft-library-root) {
+  background: rgba(255, 247, 251, 0.82) !important;
+  border: 1px solid var(--sakura-glass-border) !important;
+  box-shadow: var(--sakura-glass-shadow) !important;
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  color: var(--sakura-text);
+}
+
+html[data-theme="pink-sakura-glass"] .draft-library-root,
+html[data-theme="pink-sakura-glass"] .draft-library-root[role="dialog"] {
+  background: #fff7fb !important;
+  background-color: #fff7fb !important;
+  border: none !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  opacity: 1 !important;
+  isolation: isolate;
+  z-index: 320 !important;
+}
+
+html[data-theme="pink-sakura-glass"] .text-base-content {
+  color: var(--sakura-text);
+}
+
+html[data-theme="pink-sakura-glass"] .btn-primary {
+  background: var(--sakura-pink) !important;
+  border-color: var(--sakura-pink) !important;
+  color: #ffffff !important;
+}
+
+html[data-theme="pink-sakura-glass"] .cameraPreview,
+html[data-theme="pink-sakura-glass"] .cameraPreview video,
+html[data-theme="pink-sakura-glass"] [data-locket-camera] video,
+html[data-theme="pink-sakura-glass"] video.object-cover {
+  filter: none !important;
+  opacity: 1 !important;
+  mix-blend-mode: normal !important;
+  background: transparent !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  box-shadow: none !important;
+  border: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-theme="pink-sakura-glass"] .pillSideBtn,
+  [data-theme="pink-sakura-glass"] .cameraSideBtn,
+  [data-theme="pink-sakura-glass"] .cameraBottomNavBtn {
+    transition: none !important;
+  }
+}
+
+@supports not (
+  (backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))
+) {
+  [data-theme="pink-sakura-glass"] .cameraControlPill,
+  [data-theme="pink-sakura-glass"] .cameraBottomNav,
+  [data-theme="pink-sakura-glass"] .bg-base-100,
+  [data-theme="pink-sakura-glass"] .modal-box {
+    background: rgba(255, 247, 251, 0.94) !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+  }
+}
+/* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+   Theme: Há»“ng Lite â€” MÃ¡y yáº¿u (pink-lite)
+   Tá»‘i Æ°u cho thiáº¿t bá»‹ yáº¿u â€” khÃ´ng blur, khÃ´ng filter
+   â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
+@plugin "daisyui/theme" {
+  name: "pink-lite";
+  default: false;
+  prefersdark: false;
+  color-scheme: light;
+
+  --color-base-100: #fff8fb;
+  --color-base-200: #ffe8f1;
+  --color-base-300: #f8eaff;
+  --color-base-content: #3f1728;
+
+  --color-primary: #ec407a;
+  --color-primary-content: #ffffff;
+
+  --color-secondary: #ff6fa5;
+  --color-secondary-content: #3f1728;
+
+  --color-accent: #a855f7;
+  --color-accent-content: #ffffff;
+
+  --color-neutral: #3f1728;
+  --color-neutral-content: #fff8fb;
+
+  --color-info: oklch(75% 0.1 230);
+  --color-info-content: oklch(25% 0.04 230);
+  --color-success: oklch(72% 0.14 155);
+  --color-success-content: oklch(20% 0.04 155);
+  --color-warning: oklch(85% 0.12 85);
+  --color-warning-content: oklch(30% 0.05 85);
+  --color-error: oklch(65% 0.2 25);
+  --color-error-content: oklch(98% 0.01 25);
+
+  --radius-selector: 1rem;
+  --radius-field: 0.75rem;
+  --radius-box: 1.25rem;
+}
+
+/* Base definitions for pink-lite */
+html[data-theme="pink-lite"] {
+  color-scheme: light;
+
+  --lite-pink: #ec407a;
+  --lite-pink-soft: #ff6fa5;
+  --lite-purple: #a855f7;
+  --lite-text: #3f1728;
+  --lite-text-sec: #785367;
+
+  --lite-surface: rgba(255, 255, 255, 0.88);
+  --lite-border: rgba(236, 64, 122, 0.20);
+  --lite-shadow: 0 6px 18px rgba(138, 45, 84, 0.12);
+
+  --page-bg: #fff8fb;
+  --surface: var(--lite-surface);
+  --surface-strong: #ffffff;
+  --text-primary: var(--lite-text);
+  --text-secondary: var(--lite-text-sec);
+  --border-soft: var(--lite-border);
+  --accent: var(--lite-pink);
+  --accent-contrast: #ffffff;
+  --shadow-pink: var(--lite-shadow);
+
+  --color-base-content: var(--lite-text);
+  --color-primary: var(--lite-pink);
+  --color-primary-content: #ffffff;
+}
+
+/* Background â€” Simple static gradient */
+html[data-theme="pink-lite"],
+html[data-theme="pink-lite"] body {
+  min-height: 100%;
+  color: var(--lite-text);
+  background: linear-gradient(135deg, #fff8fb 0%, #ffe8f1 55%, #f8eaff 100%) !important;
+  /* NO fixed background attachment for performance */
+}
+
+/* Shared surface â€” NO backdrop-filter */
+html[data-theme="pink-lite"] .pinkSnowSurface,
+html[data-theme="pink-lite"] .cameraControlPill,
+html[data-theme="pink-lite"] .cameraBottomNav,
+html[data-theme="pink-lite"] .historyChip,
+html[data-theme="pink-lite"] header button.w-11,
+html[data-theme="pink-lite"] header .w-11.h-11.rounded-full,
+html[data-theme="pink-lite"] [data-header-profile="true"] > div.absolute,
+html[data-theme="pink-lite"] [data-header-chat="true"],
+html[data-theme="pink-lite"] [data-header-menu="true"],
+html[data-theme="pink-lite"] button.w-11.h-11,
+html[data-theme="pink-lite"] [data-friends-pill="true"],
+html[data-theme="pink-lite"] header button.absolute.rounded-3xl,
+html[data-theme="pink-lite"] header .bg-base-300\/70.rounded-full.absolute,
+html[data-theme="pink-lite"] .bg-base-300\/70.backdrop-blur-\[4px\],
+html[data-theme="pink-lite"] [data-zoom-badge="true"] > div {
+  background: var(--lite-surface) !important;
+  border: 1px solid var(--lite-border) !important;
+  box-shadow: var(--lite-shadow) !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  color: var(--lite-text) !important;
+}
+
+/* Fast transitions */
+html[data-theme="pink-lite"] * {
+  transition-duration: 160ms !important;
+  will-change: auto !important; /* Remove permanent will-change */
+}
+
+/* Side icons */
+html[data-theme="pink-lite"] .pillSideBtn,
+html[data-theme="pink-lite"] .cameraSideBtn {
+  background: transparent !important;
+  border-color: transparent !important;
+  color: var(--lite-text) !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+html[data-theme="pink-lite"] .pillSideBtn svg,
+html[data-theme="pink-lite"] .cameraSideBtn svg {
+  color: var(--lite-text) !important;
+  stroke: var(--lite-text);
+}
+html[data-theme="pink-lite"] .pillSideBtn:active:not(:disabled),
+html[data-theme="pink-lite"] .cameraSideBtn:active:not(:disabled) {
+  color: var(--lite-pink) !important;
+}
+html[data-theme="pink-lite"] .pillSideBtn:active:not(:disabled) svg {
+  color: var(--lite-pink) !important;
+  stroke: var(--lite-pink);
+}
+html[data-theme="pink-lite"] .pillSideBtn:disabled {
+  opacity: 0.42;
+}
+
+/* Shutter ring */
+html[data-theme="pink-lite"] .border-camera-custome,
+html[data-theme="pink-lite"] .cameraShutterRing {
+  color: var(--lite-pink) !important;
+  box-shadow: 0 0 0 5px var(--lite-pink) !important;
+}
+html[data-theme="pink-lite"] .cameraShutterCore,
+html[data-theme="pink-lite"] button[aria-label="Chá»¥p áº£nh"] .bg-white {
+  background: #ffffff !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.95);
+}
+
+/* Zoom rail */
+html[data-theme="pink-lite"] [data-zoom-slider] .bg-white\/35 {
+  background-color: rgba(236, 64, 122, 0.25) !important;
+}
+html[data-theme="pink-lite"] [data-zoom-slider] .bg-white\/90 {
+  background-color: var(--lite-pink) !important;
+}
+html[data-theme="pink-lite"] [data-zoom-slider] .rounded-full.bg-white {
+  background: #ffffff !important;
+  border: 1px solid var(--lite-border) !important;
+  box-shadow: 0 4px 12px rgba(138, 45, 84, 0.10) !important;
+}
+
+/* Bottom nav */
+html[data-theme="pink-lite"] .cameraBottomNavBtn {
+  color: var(--lite-text-sec) !important;
+}
+html[data-theme="pink-lite"] .cameraBottomNavBtn.is-active,
+html[data-theme="pink-lite"] .glassButtonActive {
+  background: color-mix(in srgb, var(--lite-pink) 15%, transparent) !important;
+  border: 1px solid color-mix(in srgb, var(--lite-pink) 30%, transparent) !important;
+  color: var(--lite-pink) !important;
+  box-shadow: none !important;
+}
+
+/* Modals & menus */
+html[data-theme="pink-lite"] .menuDrawer,
+html[data-theme="pink-lite"] .fixed.z-60.top-0.right-0.bg-base-100,
+html[data-theme="pink-lite"] .bg-base-100.flex.flex-col,
+html[data-theme="pink-lite"] .modal-box,
+html[data-theme="pink-lite"] [role="dialog"]:not([data-draft-library]),
+html[data-theme="pink-lite"] .bg-base-100:not(.draft-library-root) {
+  background: rgba(255, 255, 255, 0.96) !important;
+  border: 1px solid var(--lite-border) !important;
+  box-shadow: var(--lite-shadow) !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  color: var(--lite-text) !important;
+}
+
+html[data-theme="pink-lite"] .menuBackdrop,
+html[data-theme="pink-lite"] .fixed.inset-0.bg-base-100\/10 {
+  background: rgba(63, 23, 40, 0.15) !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+html[data-theme="pink-lite"] .menu a.bg-base-300,
+html[data-theme="pink-lite"] .menu a[aria-current="page"] {
+  background: color-mix(in srgb, var(--lite-pink) 12%, transparent) !important;
+  color: var(--lite-pink) !important;
+}
+
+/* Draft library */
+html[data-theme="pink-lite"] .draft-library-root,
+html[data-theme="pink-lite"] .draft-library-root[role="dialog"] {
+  background: #fff8fb !important;
+  background-color: #fff8fb !important;
+  border: none !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  opacity: 1 !important;
+  isolation: isolate;
+  z-index: 320 !important;
+}
+
+html[data-theme="pink-lite"] .text-base-content {
+  color: var(--lite-text);
+}
+
+html[data-theme="pink-lite"] .btn-primary {
+  background: var(--lite-pink) !important;
+  border-color: var(--lite-pink) !important;
+  color: #ffffff !important;
+}
+
+/* Camera Preview */
+html[data-theme="pink-lite"] .cameraPreview,
+html[data-theme="pink-lite"] .cameraPreview video,
+html[data-theme="pink-lite"] [data-locket-camera] video,
+html[data-theme="pink-lite"] video.object-cover {
+  filter: none !important;
+  opacity: 1 !important;
+  mix-blend-mode: normal !important;
+  background: transparent !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  box-shadow: none !important;
+  border: none !important;
+}
+
+/*
+ * Pink Glassmorphism â€” pinksnow / pink-snow
+ * Only color / background / border / shadow / opacity / backdrop-filter.
+ * Do not change layout geometry.
+ */
+html[data-theme="pinksnow"],
+html[data-theme="pink-snow"] {
+  color-scheme: light;
+
+  --pink-bg-start: #ffc1d9;
+  --pink-bg-mid: #ff93bd;
+  --pink-bg-end: #ff72a7;
+  --pink-glass: rgba(255, 255, 255, 0.58);
+  --pink-glass-strong: rgba(255, 244, 249, 0.76);
+  --pink-glass-border: rgba(255, 255, 255, 0.82);
+  --pink-glass-shadow: rgba(190, 24, 93, 0.2);
+  --pink-accent: #c2185b;
+  --pink-accent-strong: #9f123f;
+  --pink-text: #4d102c;
+  --pink-text-secondary: #6f1d45;
+
+  --page-bg: var(--pink-bg-start);
+  --surface: var(--pink-glass);
+  --surface-strong: var(--pink-glass-strong);
+  --pink-soft: #ffb7d2;
+  --pink-light: #ff8fbd;
+  --pink-primary: var(--pink-accent);
+  --pink-strong: var(--pink-accent-strong);
+  --text-primary: var(--pink-text);
+  --text-secondary: var(--pink-text-secondary);
+  --border-soft: var(--pink-glass-border);
+  --accent: var(--pink-accent);
+  --accent-contrast: #ffffff;
+  --shadow-pink: 0 10px 28px var(--pink-glass-shadow);
+
+  --color-base-content: var(--pink-text);
+  --color-primary: var(--pink-accent);
+  --color-primary-content: #ffffff;
+}
+
+/* Bright pink page base: one calm gradient, identical on desktop and mobile. */
+html[data-theme="pinksnow"],
+html[data-theme="pinksnow"] body,
+html[data-theme="pink-snow"],
+html[data-theme="pink-snow"] body {
+  min-height: 100%;
+  color: var(--pink-text);
+  background: linear-gradient(
+    180deg,
+    var(--pink-bg-start) 0%,
+    var(--pink-bg-mid) 52%,
+    var(--pink-bg-end) 100%
+  ) !important;
+  background-attachment: fixed;
+}
+
+html[data-theme="pinksnow"] #root,
+html[data-theme="pinksnow"] .bg-locket,
+html[data-theme="pinksnow"] main {
+  color: var(--pink-text);
+  background-color: transparent !important;
+  background-image: none !important;
+}
+
+/* Camera route keeps the same saturated palette with mobile-safe attachment. */
+html[data-theme="pinksnow"] body:has([data-locket-camera]),
+html[data-theme="pink-snow"] body:has([data-locket-camera]) {
+  background: linear-gradient(
+    180deg,
+    var(--pink-bg-start) 0%,
+    var(--pink-bg-mid) 52%,
+    var(--pink-bg-end) 100%
+  ) !important;
+  background-attachment: scroll !important;
+}
+
+/* Shared pink glass material (chrome only â€” not video) */
+html[data-theme="pinksnow"] .pinkSnowSurface,
+html[data-theme="pink-snow"] .pinkSnowSurface,
+html[data-theme="pinksnow"] .cameraControlPill,
+html[data-theme="pink-snow"] .cameraControlPill,
+html[data-theme="pinksnow"] .cameraBottomNav,
+html[data-theme="pink-snow"] .cameraBottomNav,
+html[data-theme="pinksnow"] .historyChip,
+html[data-theme="pink-snow"] .historyChip {
+  background: var(--pink-glass) !important;
+  border: 1px solid var(--pink-glass-border) !important;
+  box-shadow: var(--shadow-pink) !important;
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  color: var(--pink-text) !important;
+}
+
+/* Soften capture-bar highlight layer if present â€” color only */
+html[data-theme="pinksnow"] .cameraControlPill::before,
+html[data-theme="pink-snow"] .cameraControlPill::before {
+  background: linear-gradient(
+    110deg,
+    rgba(255, 255, 255, 0.35),
+    transparent 40%,
+    transparent 70%,
+    rgba(254, 207, 239, 0.2)
+  ) !important;
+}
+
+/* Side icons â€” plum/text, accent on press (color only) */
+html[data-theme="pinksnow"] .pillSideBtn,
+html[data-theme="pink-snow"] .pillSideBtn,
+html[data-theme="pinksnow"] .cameraSideBtn,
+html[data-theme="pink-snow"] .cameraSideBtn {
+  background: transparent !important;
+  border-color: transparent !important;
+  color: var(--pink-text) !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+html[data-theme="pinksnow"] .pillSideBtn svg,
+html[data-theme="pinksnow"] .cameraSideBtn svg {
+  color: var(--pink-text) !important;
+  stroke: var(--pink-text);
+}
+
+html[data-theme="pinksnow"] .pillSideBtn:active:not(:disabled),
+html[data-theme="pinksnow"] .cameraSideBtn:active:not(:disabled) {
+  color: var(--pink-accent) !important;
+}
+html[data-theme="pinksnow"] .pillSideBtn:active:not(:disabled) svg {
+  color: var(--pink-accent) !important;
+  stroke: var(--pink-accent);
+}
+
+html[data-theme="pinksnow"] .pillSideBtn:disabled {
+  opacity: 0.42;
+}
+
+/* Header chrome â€” pink glass (no geometry) */
+html[data-theme="pinksnow"]
+  header
+  button.w-11.h-11:not([data-header-profile="true"]),
+html[data-theme="pink-snow"]
+  header
+  button.w-11.h-11:not([data-header-profile="true"]),
+html[data-theme="pinksnow"]
+  div.fixed.top-0.left-0.w-full
+  button.w-11.h-11:not([data-header-profile="true"]),
+html[data-theme="pink-snow"]
+  div.fixed.top-0.left-0.w-full
+  button.w-11.h-11:not([data-header-profile="true"]) {
+  background: var(--pink-glass) !important;
+  border: 1px solid var(--pink-glass-border) !important;
+  box-shadow: var(--shadow-pink) !important;
+  backdrop-filter: blur(14px) !important;
+  -webkit-backdrop-filter: blur(14px) !important;
+  color: var(--pink-text) !important;
+}
+
+html[data-theme="pinksnow"] button[data-header-profile="true"],
+html[data-theme="pink-snow"] button[data-header-profile="true"] {
+  background: transparent !important;
+  border-color: transparent !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+html[data-theme="pinksnow"] [data-header-profile="true"] > div.absolute,
+html[data-theme="pink-snow"] [data-header-profile="true"] > div.absolute {
+  background: var(--pink-glass) !important;
+  border: 1px solid var(--pink-glass-border) !important;
+  box-shadow: 0 8px 22px var(--pink-glass-shadow) !important;
+  backdrop-filter: blur(14px) !important;
+  -webkit-backdrop-filter: blur(14px) !important;
+}
+
+/* Friends pill */
+html[data-theme="pinksnow"] [data-friends-pill="true"],
+html[data-theme="pink-snow"] [data-friends-pill="true"],
+html[data-theme="pinksnow"] header button.absolute.rounded-3xl {
+  background: var(--pink-glass) !important;
+  border: 1px solid var(--pink-glass-border) !important;
+  box-shadow: var(--shadow-pink) !important;
+  backdrop-filter: blur(14px) !important;
+  -webkit-backdrop-filter: blur(14px) !important;
+  color: var(--pink-text) !important;
+}
+
+/* Avatar disc behind profile image */
+html[data-theme="pinksnow"] [data-header-profile="true"] > .rounded-full.absolute,
+html[data-theme="pink-snow"] [data-header-profile="true"] > .rounded-full.absolute {
+  background: var(--pink-glass) !important;
+  border: 1px solid var(--pink-glass-border) !important;
+  box-shadow: 0 8px 22px var(--pink-glass-shadow) !important;
+  backdrop-filter: blur(14px) !important;
+  -webkit-backdrop-filter: blur(14px) !important;
+}
+
+/* Shutter ring â€” accent #d81b60 (color/shadow only) */
+html[data-theme="pinksnow"] .border-camera-custome,
+html[data-theme="pink-snow"] .border-camera-custome,
+html[data-theme="pinksnow"] .cameraShutterRing,
+html[data-theme="pink-snow"] .cameraShutterRing {
+  color: var(--pink-accent) !important;
+  box-shadow: 0 0 0 5px var(--pink-accent) !important;
+}
+
+html[data-theme="pinksnow"] .cameraShutterCore,
+html[data-theme="pinksnow"] button[aria-label="Chá»¥p áº£nh"] .bg-white {
+  background: #ffffff !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.95);
+}
+
+/* Zoom rail â€” soft pink track / accent fill */
+html[data-theme="pinksnow"] [data-zoom-slider] .bg-white\/35 {
+  background-color: rgba(255, 223, 237, 0.58) !important;
+}
+html[data-theme="pinksnow"] [data-zoom-slider] .bg-white\/90 {
+  background-color: var(--pink-accent) !important;
+}
+html[data-theme="pinksnow"] [data-zoom-slider] .rounded-full.bg-white {
+  background: #ffffff !important;
+  border: 1px solid var(--pink-glass-border) !important;
+  box-shadow: 0 4px 12px var(--pink-glass-shadow) !important;
+}
+
+html[data-theme="pinksnow"] [data-zoom-badge="true"] > div {
+  background: rgba(159, 18, 63, 0.9) !important;
+  border: 1px solid var(--pink-glass-border) !important;
+  color: #ffffff !important;
+  box-shadow: 0 5px 16px rgba(95, 10, 44, 0.24) !important;
+  backdrop-filter: blur(8px) !important;
+  -webkit-backdrop-filter: blur(8px) !important;
+  text-shadow: 0 1px 2px rgba(77, 16, 44, 0.55);
+}
+
+html[data-theme="pinksnow"] [data-zoom-badge="true"] .text-white,
+html[data-theme="pinksnow"] [data-zoom-slider] .text-white,
+html[data-theme="pinksnow"] [data-zoom-slider] .text-white\/80 {
+  color: #ffffff !important;
+}
+
+/* Bottom nav active / history active */
+html[data-theme="pinksnow"] .cameraBottomNavBtn {
+  color: var(--text-secondary) !important;
+}
+html[data-theme="pinksnow"] .cameraBottomNavBtn.is-active,
+html[data-theme="pinksnow"] .glassButtonActive {
+  background: color-mix(in srgb, var(--pink-accent) 18%, transparent) !important;
+  border: 1px solid color-mix(in srgb, var(--pink-accent) 35%, transparent) !important;
+  color: var(--pink-accent) !important;
+  box-shadow: none !important;
+}
+
+/* Sidebar / drawer â€” pink glass (color only) */
+html[data-theme="pinksnow"] .menuDrawer,
+html[data-theme="pink-snow"] .menuDrawer,
+html[data-theme="pinksnow"] .fixed.z-60.top-0.right-0.bg-base-100,
+html[data-theme="pinksnow"] .bg-base-100.flex.flex-col {
+  background: var(--pink-glass-strong) !important;
+  border-color: var(--pink-glass-border) !important;
+  box-shadow: -8px 0 28px var(--pink-glass-shadow) !important;
+  backdrop-filter: blur(14px) !important;
+  -webkit-backdrop-filter: blur(14px) !important;
+  color: var(--pink-text) !important;
+}
+
+html[data-theme="pinksnow"] .menuBackdrop,
+html[data-theme="pinksnow"] .fixed.inset-0.bg-base-100\/10 {
+  background: rgba(77, 16, 44, 0.18) !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+/* Active menu item */
+html[data-theme="pinksnow"] .menu a.bg-base-300,
+html[data-theme="pinksnow"] .menu a[aria-current="page"] {
+  background: color-mix(in srgb, var(--pink-accent) 14%, transparent) !important;
+  color: var(--pink-accent) !important;
+}
+
+/* Cards / modals / bottom sheets */
+html[data-theme="pinksnow"] .modal-box,
+html[data-theme="pinksnow"] [role="dialog"]:not([data-draft-library]),
+html[data-theme="pinksnow"] .bg-base-100:not(.draft-library-root) {
+  background: var(--pink-glass-strong) !important;
+  border: 1px solid var(--pink-glass-border) !important;
+  box-shadow: var(--shadow-pink) !important;
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  color: var(--pink-text);
+}
+
+/* Draft library = full page opaque (never glass over live camera â†’ lag) */
+.draft-library-root,
+.draft-library-root[role="dialog"],
+html[data-theme="pinksnow"] .draft-library-root,
+html[data-theme="pinksnow"] .draft-library-root[role="dialog"],
+html[data-theme="pink-snow"] .draft-library-root,
+html[data-theme="glass"] .draft-library-root,
+html[data-theme="glass"] .draft-library-root[role="dialog"] {
+  background: #fdfbfb !important;
+  background-color: #fdfbfb !important;
+  border: none !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  opacity: 1 !important;
+  isolation: isolate;
+  /* Che camera + controls phÃ­a dÆ°á»›i */
+  z-index: 320 !important;
+}
+
+html[data-theme="pinksnow"] .draft-library-root,
+html[data-theme="pinksnow"] .draft-library-root[role="dialog"] {
+  background: #ffc5dc !important;
+  background-color: #ffc5dc !important;
+  color: var(--pink-text) !important;
+}
+
+html[data-theme="dark"] .draft-library-root,
+html[data-theme="dark"] .draft-library-root[role="dialog"],
+html[data-theme="black"] .draft-library-root {
+  background: #1a1a1a !important;
+  background-color: #1a1a1a !important;
+  color: #f5f5f5 !important;
+}
+
+.draft-library-root .draft-library-card {
+  background: #f0ecec !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+html[data-theme="pinksnow"] .draft-library-root .draft-library-card {
+  background: rgba(255, 245, 249, 0.82) !important;
+  color: var(--pink-text) !important;
+}
+
+html[data-theme="dark"] .draft-library-root .draft-library-card,
+html[data-theme="black"] .draft-library-root .draft-library-card {
+  background: #2a2a2a !important;
+}
+
+/* Khi thÆ° viá»‡n má»Ÿ: áº©n/táº¯t hit-test camera chrome (phÃ²ng há»Ÿ z-index) */
+html.draft-library-open .cameraPreview,
+html.draft-library-open [data-camera-root] {
+  visibility: hidden !important;
+  pointer-events: none !important;
+}
+
+html[data-theme="pinksnow"] .text-base-content {
+  color: var(--pink-text);
+}
+
+html[data-theme="pinksnow"] .btn-primary {
+  background: var(--pink-accent) !important;
+  border-color: var(--pink-accent) !important;
+  color: #ffffff !important;
+}
+
+/* Never tint live camera media */
+html[data-theme="pinksnow"] .cameraPreview,
+html[data-theme="pinksnow"] .cameraPreview video,
+html[data-theme="pinksnow"] [data-locket-camera] video,
+html[data-theme="pinksnow"] video.object-cover {
+  filter: none !important;
+  opacity: 1 !important;
+  mix-blend-mode: normal !important;
+  background: transparent !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  box-shadow: none !important;
+  border: none !important;
+}
+
+/* End Pink Snow theme. */
+/* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+   Theme: Glass â€” surfaces + chrome (no full-screen blur)
+   â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
+html[data-theme="glass"] {
+  color-scheme: light;
+
+  --page-bg: #edf2f8;
+  --text-primary: #17202c;
+  --text-secondary: #536071;
+
+  --accent: var(--color-primary, #ffb000);
+  --accent-contrast: #ffffff;
+
+  --glass-bg: rgba(255, 255, 255, 0.46);
+  --glass-bg-strong: rgba(255, 255, 255, 0.68);
+  --glass-border: rgba(255, 255, 255, 0.72);
+  --glass-highlight: rgba(255, 255, 255, 0.88);
+
+  --glass-shadow:
+    0 12px 34px rgba(31, 44, 61, 0.14),
+    inset 0 1px 0 rgba(255, 255, 255, 0.82),
+    inset 0 -1px 0 rgba(255, 255, 255, 0.18);
+}
+
+html[data-theme="glass"],
+html[data-theme="glass"] body {
+  min-height: 100%;
+  background:
+    radial-gradient(
+      circle at 15% 10%,
+      rgba(145, 188, 255, 0.32),
+      transparent 34%
+    ),
+    radial-gradient(
+      circle at 88% 18%,
+      rgba(255, 170, 211, 0.28),
+      transparent 32%
+    ),
+    linear-gradient(
+      145deg,
+      #f8fbff,
+      #e9f0f8 52%,
+      #f8eef5
+    ) !important;
+  background-attachment: fixed;
+  color: var(--text-primary, var(--color-base-content));
+}
+
+/* Soft bg on camera â€” never cover video */
+html[data-theme="glass"] body:has([data-locket-camera]) {
+  background:
+    radial-gradient(circle at 18% 8%, rgba(145, 188, 255, 0.22), transparent 30%),
+    radial-gradient(circle at 90% 12%, rgba(255, 170, 211, 0.18), transparent 28%),
+    linear-gradient(145deg, #f8fbff, #e9f0f8 55%, #f6eef4) !important;
+  background-attachment: scroll !important;
+}
+
+/* Shared glass look â€” do NOT force position:relative on header absolute pill */
+.glassSurface,
+html[data-theme="glass"] .cameraControlPill,
+html[data-theme="glass"] .cameraBottomNav {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(255, 255, 255, 0.66),
+      rgba(255, 255, 255, 0.30)
+    ) !important;
+
+  border: 1px solid var(--glass-border, rgba(255, 255, 255, 0.72)) !important;
+  box-shadow: var(--glass-shadow) !important;
+
+  backdrop-filter: blur(16px) saturate(145%);
+  -webkit-backdrop-filter: blur(16px) saturate(145%);
+}
+
+/* Glass chrome look without stealing layout position */
+html[data-theme="glass"] [data-zoom-badge="true"] > div,
+html[data-theme="glass"] [data-zoom-slider] .previewChip {
+  isolation: isolate;
+  background:
+    linear-gradient(
+      145deg,
+      rgba(255, 255, 255, 0.66),
+      rgba(255, 255, 255, 0.30)
+    ) !important;
+  border: 1px solid var(--glass-border, rgba(255, 255, 255, 0.72)) !important;
+  box-shadow: var(--glass-shadow) !important;
+  backdrop-filter: blur(16px) saturate(145%);
+  -webkit-backdrop-filter: blur(16px) saturate(145%);
+}
+
+.glassSurface::before,
+html[data-theme="glass"] .cameraControlPill::before,
+html[data-theme="glass"] .cameraBottomNav::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none !important;
+  border-radius: inherit;
+  background:
+    linear-gradient(
+      120deg,
+      rgba(255, 255, 255, 0.46),
+      transparent 34%,
+      transparent 68%,
+      rgba(255, 255, 255, 0.12)
+    );
+}
+
+/* Children of glass surfaces sit above highlight */
+html[data-theme="glass"] .cameraControlPill > *,
+html[data-theme="glass"] .cameraBottomNav > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* Nested buttons: NO second backdrop-filter */
+.glassButton,
+html[data-theme="glass"] .pillSideBtn,
+html[data-theme="glass"] .cameraSideBtn,
+html[data-theme="glass"] .cameraBottomNavBtn,
+html[data-theme="glass"] .historyChip {
+  background: rgba(255, 255, 255, 0.28) !important;
+  border: 1px solid rgba(255, 255, 255, 0.34) !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  color: var(--text-primary, var(--color-base-content)) !important;
+  box-shadow: none !important;
+  transition:
+    transform 130ms ease,
+    background-color 180ms ease,
+    border-color 180ms ease;
+}
+
+html[data-theme="glass"] .pillSideBtn:active:not(:disabled),
+html[data-theme="glass"] .cameraSideBtn:active:not(:disabled),
+html[data-theme="glass"] .cameraBottomNavBtn:active,
+html[data-theme="glass"] .historyChip:active {
+  transform: scale(0.95);
+  background: rgba(255, 255, 255, 0.42) !important;
+}
+
+html[data-theme="glass"] .cameraBottomNavBtn.is-active,
+html[data-theme="glass"] .glassButtonActive {
+  background: rgba(255, 255, 255, 0.76) !important;
+  border-color: rgba(255, 255, 255, 0.90) !important;
+  box-shadow:
+    0 5px 16px rgba(31, 44, 61, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 0.95) !important;
+}
+
+/*
+ * Friends pill MUST stay absolutely centered (left-1/2 -translate-x-1/2).
+ * Never set position:relative here â€” that was pushing "N ngÆ°á»i báº¡n" to the side.
+ */
+html[data-theme="glass"] header button[data-friends-pill="true"],
+html[data-theme="glass"] header button.absolute.rounded-3xl,
+html[data-theme="glass"] header button.absolute.left-1\/2,
+html[data-theme="glass"] .cameraHeaderFriends {
+  position: absolute !important;
+  left: 50% !important;
+  right: auto !important;
+  top: auto !important;
+  transform: translateX(-50%) !important;
+  z-index: 90 !important;
+  margin: 0 !important;
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(255, 255, 255, 0.66),
+      rgba(255, 255, 255, 0.30)
+    ) !important;
+  border: 1px solid var(--glass-border) !important;
+  box-shadow: var(--glass-shadow) !important;
+  backdrop-filter: blur(16px) saturate(145%) !important;
+  -webkit-backdrop-filter: blur(16px) saturate(145%) !important;
+  color: var(--text-primary) !important;
+}
+
+html[data-theme="glass"] header button[data-friends-pill="true"]:active,
+html[data-theme="glass"] header button.absolute.rounded-3xl:active,
+html[data-theme="glass"] header button.absolute.left-1\/2:active {
+  /* keep horizontal center when pressing â€” only scale */
+  transform: translateX(-50%) scale(1.03) !important;
+}
+
+/* Header round buttons (avatar frame / chat / menu) â€” not the centered pill */
+html[data-theme="glass"] header .w-11.h-11.rounded-full:not(.absolute),
+html[data-theme="glass"] .cameraHeaderBtn {
+  background: rgba(255, 255, 255, 0.46) !important;
+  border: 1px solid rgba(255, 255, 255, 0.55) !important;
+  backdrop-filter: blur(14px) saturate(140%) !important;
+  -webkit-backdrop-filter: blur(14px) saturate(140%) !important;
+  box-shadow: 0 6px 16px rgba(31, 44, 61, 0.1) !important;
+}
+
+/* Avatar outer glass disc â€” keep behind avatar image */
+html[data-theme="glass"] header .bg-base-300\/70.rounded-full.absolute {
+  position: absolute !important;
+  background: rgba(255, 255, 255, 0.5) !important;
+  border: 1px solid rgba(255, 255, 255, 0.6) !important;
+  backdrop-filter: blur(12px) !important;
+  -webkit-backdrop-filter: blur(12px) !important;
+}
+
+/* Capture shutter â€” solid / strong glass, clear accent ring */
+html[data-theme="glass"] .border-camera-custome,
+html[data-theme="glass"] .cameraShutterRing {
+  color: var(--color-primary);
+  box-shadow: 0 0 0 5px var(--color-primary);
+}
+
+html[data-theme="glass"] .cameraShutterCore {
+  background: #ffffff !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.95);
+}
+
+/* Zoom rail */
+html[data-theme="glass"] [data-zoom-slider] .bg-white\/35 {
+  background-color: rgba(255, 255, 255, 0.45) !important;
+}
+html[data-theme="glass"] [data-zoom-slider] .bg-white\/90 {
+  background-color: color-mix(in srgb, var(--color-primary) 75%, white) !important;
+}
+html[data-theme="glass"] [data-zoom-slider] .rounded-full.bg-white {
+  background: rgba(255, 255, 255, 0.92) !important;
+  border: 1px solid rgba(255, 255, 255, 0.95) !important;
+  box-shadow: 0 4px 12px rgba(31, 44, 61, 0.14) !important;
+}
+
+/* Flash / zoom chips inside preview */
+html[data-theme="glass"] .previewChip {
+  background: rgba(255, 255, 255, 0.42) !important;
+  border: 1px solid rgba(255, 255, 255, 0.55) !important;
+  backdrop-filter: blur(12px) !important;
+  -webkit-backdrop-filter: blur(12px) !important;
+  color: #fff !important;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.35);
+}
+
+/* Cards / modals â€” solid-ish glass, no nested blur on children */
+html[data-theme="glass"] .modal-box,
+html[data-theme="glass"] [role="dialog"]:not([data-draft-library]),
+html[data-theme="glass"] .bg-base-100:not(.draft-library-root) {
+  background: rgba(255, 255, 255, 0.78) !important;
+  border: 1px solid rgba(255, 255, 255, 0.7) !important;
+  box-shadow: var(--glass-shadow) !important;
+  backdrop-filter: blur(16px) saturate(140%);
+  -webkit-backdrop-filter: blur(16px) saturate(140%);
+}
+
+/* Never glass the live camera frame */
+html[data-theme="glass"] .cameraPreview,
+html[data-theme="glass"] [data-zoom-slider] video,
+html[data-theme="glass"] video.object-cover {
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+@supports not (
+  (backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))
+) {
+  [data-theme="glass"] .glassSurface,
+  [data-theme="glass"] .cameraControlPill,
+  [data-theme="glass"] .cameraBottomNav,
+  [data-theme="glass"] .bg-base-100,
+  [data-theme="glass"] .modal-box {
+    background: rgba(245, 248, 252, 0.94) !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-theme="glass"] .glassButton,
+  [data-theme="glass"] .glassSurface,
+  [data-theme="glass"] .pillSideBtn,
+  [data-theme="glass"] .cameraSideBtn,
+  [data-theme="glass"] .cameraBottomNavBtn {
+    transition: none !important;
+  }
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  [data-theme="glass"] .glassSurface,
+  [data-theme="glass"] .cameraControlPill,
+  [data-theme="glass"] .cameraBottomNav,
+  [data-theme="glass"] .bg-base-100 {
+    background: rgba(248, 250, 253, 0.96) !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+  }
+}
+
+/* ═══════════════════════════════════════════
+   Theme: Hồng Tuyết Rơi AI ✨ (pink-snow-ai)
+   BRIGHT PINK Light Mode - Hardware Accelerated Snow
+   ═══════════════════════════════════════════ */
+@plugin "daisyui/theme" {
+  name: "pink-snow-ai";
+  default: false;
+  prefersdark: false;
+  color-scheme: light;
+
+  --color-base-100: #ff9fc3;
+  --color-base-200: #ffb9d2;
+  --color-base-300: #ff91b9;
+  --color-base-content: #1E293B;
+  --color-primary: #ed1765;
+  --color-primary-content: #FFFFFF;
+  --color-secondary: #f52f78;
+  --color-secondary-content: #FFFFFF;
+  --color-accent: #ff6fa7;
+  --color-accent-content: #1E293B;
+  --color-neutral: #ffacd0;
+  --color-neutral-content: #1E293B;
+  --color-info: #ff6fa7;
+  --color-success: #f472b6;
+  --color-warning: #fb7185;
+  --color-error: #e11d48;
+}
+
+/* Base definitions for pink-snow-ai */
+html[data-theme="pink-snow-ai"] {
+  color-scheme: light;
+
+  --pink-ai-accent: #ed1765;
+  --pink-ai-glow: rgba(237, 23, 101, 0.35);
+  --pink-ai-surface: rgba(255, 172, 208, 0.75);
+  --pink-ai-border: #f52f78;
+  --pink-ai-shadow: 0 8px 24px rgba(237, 23, 101, 0.25);
+  --pink-ai-text: #1E293B;
+  --pink-ai-text-sec: #475569;
+}
+
+html[data-theme="pink-snow-ai"],
+html[data-theme="pink-snow-ai"] body {
+  min-height: 100%;
+  color: var(--pink-ai-text);
+  background-color: #ff9fc3;
+  background-image: linear-gradient(180deg, #ff91ba 0%, #ffabc9 48%, #ff96bd 100%);
+  background-attachment: fixed;
+}
+
+/* HARDWARE ACCELERATED SNOWFALL MOVED TO DOM IN SnowEffect.jsx */
+
+/* ===== GLASSMORPHISM SURFACES (BRIGHT PINK) ===== */
+html[data-theme="pink-snow-ai"] .pinkSnowSurface,
+html[data-theme="pink-snow-ai"] .cameraControlPill,
+html[data-theme="pink-snow-ai"] .cameraBottomNav,
+html[data-theme="pink-snow-ai"] .historyChip,
+html[data-theme="pink-snow-ai"] header .w-11.h-11.rounded-full,
+html[data-theme="pink-snow-ai"] [data-header-profile="true"] > div.absolute,
+html[data-theme="pink-snow-ai"] [data-header-chat="true"],
+html[data-theme="pink-snow-ai"] [data-header-menu="true"],
+html[data-theme="pink-snow-ai"] [data-friends-pill="true"],
+html[data-theme="pink-snow-ai"] header button.absolute.rounded-3xl,
+html[data-theme="pink-snow-ai"] header .bg-base-300\/70.rounded-full.absolute,
+html[data-theme="pink-snow-ai"] .bg-base-300\/70.backdrop-blur-\[4px\],
+html[data-theme="pink-snow-ai"] [data-zoom-badge="true"] > div {
+  background: var(--pink-ai-surface) !important;
+  border: 1px solid var(--pink-ai-border) !important;
+  box-shadow: var(--pink-ai-shadow) !important;
+  backdrop-filter: blur(12px) !important;
+  -webkit-backdrop-filter: blur(12px) !important;
+  color: var(--pink-ai-text) !important;
+}
+
+/* Menu sidebar / popup — BRIGHT PINK */
+html[data-theme="pink-snow-ai"] .menuDrawer,
+html[data-theme="pink-snow-ai"] .fixed.z-60.top-0.right-0.bg-base-100,
+html[data-theme="pink-snow-ai"] .bg-base-100.flex.flex-col,
+html[data-theme="pink-snow-ai"] .modal-box,
+html[data-theme="pink-snow-ai"] [role="dialog"]:not([data-draft-library]),
+html[data-theme="pink-snow-ai"] .bg-base-100:not(.draft-library-root) {
+  background: rgba(255, 172, 208, 0.94) !important;
+  border: 1px solid var(--pink-ai-border) !important;
+  box-shadow: var(--pink-ai-shadow), 0 0 40px rgba(237, 23, 101, 0.12) !important;
+  backdrop-filter: blur(20px) !important;
+  -webkit-backdrop-filter: blur(20px) !important;
+  color: var(--pink-ai-text) !important;
+}
+
+html[data-theme="pink-snow-ai"] .menuBackdrop,
+html[data-theme="pink-snow-ai"] .fixed.inset-0.bg-base-100\/10 {
+  background: rgba(255, 145, 186, 0.4) !important;
+  backdrop-filter: blur(6px) !important;
+  -webkit-backdrop-filter: blur(6px) !important;
+}
+
+/* Side icons (Flash/Lens/Timer) */
+html[data-theme="pink-snow-ai"] .pillSideBtn,
+html[data-theme="pink-snow-ai"] .cameraSideBtn {
+  background: transparent !important;
+  border-color: transparent !important;
+  color: var(--pink-ai-text) !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+}
+html[data-theme="pink-snow-ai"] .pillSideBtn svg,
+html[data-theme="pink-snow-ai"] .cameraSideBtn svg {
+  color: var(--pink-ai-text) !important;
+  stroke: var(--pink-ai-text);
+  filter: drop-shadow(0 1px 2px rgba(255, 79, 145, 0.3));
+}
+html[data-theme="pink-snow-ai"] .pillSideBtn:active:not(:disabled),
+html[data-theme="pink-snow-ai"] .cameraSideBtn:active:not(:disabled) {
+  color: var(--pink-ai-accent) !important;
+}
+html[data-theme="pink-snow-ai"] .pillSideBtn:active:not(:disabled) svg {
+  color: var(--pink-ai-accent) !important;
+  stroke: var(--pink-ai-accent);
+}
+html[data-theme="pink-snow-ai"] .pillSideBtn:disabled { opacity: 0.4; }
+
+/* Shutter ring (Nút chụp ảnh) */
+html[data-theme="pink-snow-ai"] .border-camera-custome,
+html[data-theme="pink-snow-ai"] .cameraShutterRing {
+  color: var(--pink-ai-accent) !important;
+  box-shadow: 0 0 0 4px var(--pink-ai-accent), 0 0 20px var(--pink-ai-glow) !important;
+}
+html[data-theme="pink-snow-ai"] .cameraShutterCore,
+html[data-theme="pink-snow-ai"] button[aria-label="Chụp ảnh"] .bg-white {
+  background: #ffffff !important;
+  box-shadow: inset 0 2px 8px rgba(255, 79, 145, 0.3);
+}
+
+/* Zoom rail */
+html[data-theme="pink-snow-ai"] [data-zoom-slider] .bg-white\/35 {
+  background-color: rgba(255, 79, 145, 0.2) !important;
+}
+html[data-theme="pink-snow-ai"] [data-zoom-slider] .bg-white\/90 {
+  background-color: var(--pink-ai-accent) !important;
+  box-shadow: 0 0 10px var(--pink-ai-glow) !important;
+}
+html[data-theme="pink-snow-ai"] [data-zoom-slider] .rounded-full.bg-white {
+  background: #ffffff !important;
+  border: 1px solid var(--pink-ai-accent) !important;
+  box-shadow: 0 0 12px var(--pink-ai-glow) !important;
+}
+
+/* Bottom nav */
+html[data-theme="pink-snow-ai"] .cameraBottomNavBtn {
+  color: var(--pink-ai-text-sec) !important;
+}
+html[data-theme="pink-snow-ai"] .cameraBottomNavBtn.is-active,
+html[data-theme="pink-snow-ai"] .glassButtonActive {
+  background: rgba(255, 79, 145, 0.18) !important;
+  border: 1px solid rgba(255, 79, 145, 0.35) !important;
+  color: var(--pink-ai-text) !important;
+  box-shadow: 0 0 15px rgba(255, 79, 145, 0.2) !important;
+}
+
+/* Menu active state */
+html[data-theme="pink-snow-ai"] .menu a.bg-base-300,
+html[data-theme="pink-snow-ai"] .menu a[aria-current="page"] {
+  background: rgba(255, 79, 145, 0.2) !important;
+  color: #172033 !important;
+  border-left: 3px solid var(--pink-ai-accent);
+}
+
+/* Draft library */
+html[data-theme="pink-snow-ai"] .draft-library-root,
+html[data-theme="pink-snow-ai"] .draft-library-root[role="dialog"] {
+  background: #ffb9d2 !important;
+  background-color: #ffb9d2 !important;
+  border: none !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+  z-index: 320 !important;
+}
+
+html[data-theme="pink-snow-ai"] .text-base-content {
+  color: var(--pink-ai-text);
+}
+
+html[data-theme="pink-snow-ai"] .btn-primary {
+  background: #ed1765 !important;
+  border-color: #ed1765 !important;
+  color: #ffffff !important;
+  box-shadow: 0 4px 15px rgba(237, 23, 101, 0.35) !important;
+}
+
+/* Live Camera luôn sắc nét, không bị tint */
+html[data-theme="pink-snow-ai"] .cameraPreview,
+html[data-theme="pink-snow-ai"] .cameraPreview video,
+html[data-theme="pink-snow-ai"] [data-locket-camera] video,
+html[data-theme="pink-snow-ai"] video.object-cover {
+  filter: none !important;
+  opacity: 1 !important;
+  mix-blend-mode: normal !important;
+  background: transparent !important;
+  backdrop-filter: none !important;
+}
+
+@plugin "daisyui/theme" {
+  name: "ocean-blue";
+  default: false;
+  prefersdark: false;
+  color-scheme: light;
+
+  --color-base-100: #e5f7ff;
+  --color-base-200: #9bdcf7;
+  --color-base-300: #38bdf8;
+  --color-base-content: #073b5c;
+
+  --color-primary: #075985;
+  --color-primary-content: #ffffff;
+  --color-secondary: #0284c7;
+  --color-secondary-content: #ffffff;
+  --color-accent: #38bdf8;
+  --color-accent-content: #073b5c;
+  --color-neutral: #075985;
+  --color-neutral-content: #ffffff;
+
+  --color-info: #38bdf8;
+  --color-info-content: #073b5c;
+  --color-success: #0f9f76;
+  --color-success-content: #ffffff;
+  --color-warning: #f59e0b;
+  --color-warning-content: #422006;
+  --color-error: #e5484d;
+  --color-error-content: #ffffff;
+
+  --radius-selector: 1rem;
+  --radius-field: 0.75rem;
+  --radius-box: 1.25rem;
+}
+

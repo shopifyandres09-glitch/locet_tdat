@@ -1,0 +1,104 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+glite-debug.log*
+
+node_modules
+# dist committed as build fallback
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.firebase/
+.firebaserc
+# firebase.json
+
+.env.development
+# .env.production is committed so Render static build has VITE_* URLs
+.env.local
+.env.*.local
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+glite-debug.log*
+
+node_modules
+# dist committed as build fallback
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.firebase/
+.firebaserc
+# firebase.json
+
+.env.development
+# .env.production is committed so Render static build has VITE_* URLs
+.env.local
+.env.*.local
+
+src/config/firebase.js
+
+stats.html
+.env
+
+# Google Drive admin secrets (form web)
+data/
+_upgrade_backup_*/
+package.new.json
+apps/
+public_legacy_locket/
+temp_assets/
+
+# Admin Secrets & Large files
+*key.json
+*secret.json
+*.pem
+serviceAccount*.json
+*.txt
+kanade.txt
+romaji.txt
+tiengnhat.txt
+vi_label_objects.txt
+test*.js
+check_deploy.*
+live*.*
+index_old.js
+old_bundle.js
+old_index.jsx
+overlays.json
+chunk.js
+convert.cjs
+ai-pro-store/
+
+# Automated test artifacts
+tests/playwright-report/
+tests/test-results/
